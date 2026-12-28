@@ -6,7 +6,7 @@ You’ll need Node.js and a SmartSpectra API key with available credits.
 
 ### Run the app on your Mac
 
-1. Download the project from GitHub and open the `three-seconds-to-react` folder in VS Code.
+1. Download the project from GitHub and open the `ten-seconds-to-react` folder in VS Code.
 2. Open the terminal in VS Code and run `npm install`.
 3. Create a file called `.env.local` next to `package.json`. Add the line below and replace `your_own_key_here` with your own SmartSpectra API key.
 
